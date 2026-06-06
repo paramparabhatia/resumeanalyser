@@ -1,0 +1,6 @@
+Software Engineering Intern
+
+Requirements:
+Python
+Git
+Problem Solving

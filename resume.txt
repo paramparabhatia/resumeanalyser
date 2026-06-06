@@ -1,0 +1,10 @@
+Parampara Bhatia
+
+Skills:
+Python
+Git
+Communication
+
+Projects:
+Smoke Detector System
+Mood Tracker
